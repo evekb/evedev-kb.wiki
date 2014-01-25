@@ -1,0 +1,14 @@
+Tables based on CCP Tables
+
+kb3_constellations
+kb3_dgmattributetypes
+kb3_dgmeffects
+kb3_dgmtypeattributes
+kb3_dgmtypeeffects
+kb3_eveunits
+kb3_invtypes
+kb3_moons
+kb3_races
+kb3_regions
+kb3_system_jumps
+kb3_systems
