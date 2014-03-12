@@ -1,0 +1,13 @@
+h2. Checklist for releasing a new version
+
+* Update version, DB version, ... in common/includes/constants.php
+* Update README
+* Create a release on github
+** Download release and upload to evekb.org (Name: EDKx.y.z.a.zip)
+* Check the changed files to create an auto-updater archive:
+** git  diff --name-only R4.0.7.0          (last release was R4.0.7.0)
+* Create the zip archive for autoupdater
+** e.g.  zip ../CodeUpdate4.0.7.0-4.0.7.1.zip `git diff --name-only R4.0.7.0`
+** Be careful to remove any files from install directory!
+* Upload autoupdater archive to evekb.org
+* Update the update.xml file on evekb.org
