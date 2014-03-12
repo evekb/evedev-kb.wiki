@@ -2,6 +2,8 @@ h2. Checklist for releasing a new version
 
 * Update version, DB version, ... in common/includes/constants.php
 * Update README
+* Create todelete.txt file if needed
+* Update cache/checksums.sha1 file
 * Create a release on github
 ** Download release and upload to evekb.org (Name: EDKx.y.z.a.zip)
 * Check the changed files to create an auto-updater archive:
