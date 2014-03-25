@@ -1,7 +1,7 @@
 h2. Checklist for releasing a new version
 
 * Update version, DB version, ... in common/includes/constants.php
-* Update README
+* Update README (git log --oneline R4.0.7.0..)
 * Create todelete.txt file if needed
 * Update cache/checksums.sha1 file
 * Create a release on github
