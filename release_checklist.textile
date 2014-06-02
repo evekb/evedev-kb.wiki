@@ -9,7 +9,7 @@ h2. Checklist for releasing a new version
 * Check the changed files to create an auto-updater archive:
 ** git  diff --name-only R4.0.7.0          (last release was R4.0.7.0)
 * Create the zip archive for autoupdater
-** e.g.  zip ../CodeUpdate4.0.7.0-4.0.7.1.zip `git diff --name-only R4.0.7.0`
-** Be careful to remove any files from install directory!
+** e.g.  zip ../CodeUpdate4.2.0.0-4.2.1.0.zip -xinstall/\* `git diff --name-only R4.2.0.0`
+** install folder must not be included!
 * Upload autoupdater archive to evekb.org
 * Update the update.xml file on evekb.org
